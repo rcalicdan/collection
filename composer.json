@@ -11,7 +11,9 @@
         "phpstan/phpstan": "2.2.15",
         "phpunit/phpunit": "^13.0",
         "squizlabs/php_codesniffer": "^4.0",
-        "slevomat/coding-standard": "^8.16"
+        "slevomat/coding-standard": "^8.16",
+        "brianium/paratest": "*",
+        "typephp/typephp": "*"
     },
     "autoload": {
         "psr-4": {
