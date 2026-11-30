@@ -236,7 +236,7 @@ return [
     | hundreds of disk I/O checks per request for maximum performance.
     | Note: If disabled, you must run `php bin/typephp cache:clear` on deployment.
     */
-    'cache_check_mtime' => true,
+    'cache_check_mtime' => false,
 
     /*
     |--------------------------------------------------------------------------

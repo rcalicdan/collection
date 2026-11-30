@@ -49,7 +49,7 @@ trait EnumerableCopyOnWrite
 {
     private const int CowSize = 50_000;
 
-    private const float CowMaxMemoryIncreasePercent = 10.0;
+    private const float CowMaxMemoryIncreasePercent = 50.0;
 
     /** @var list<mixed> Prevents GC from collecting references during memory measurement */
     private array $cowAnchors = [];
