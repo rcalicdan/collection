@@ -78,7 +78,7 @@ return [
     |                        files were instrumented. Prevents CI passes when include patterns match nothing.
     */
     'on_violation'       => 'throw',
-    'report_file'        => null,
+    'report_file'        => 'var/typephp.json',
     'fail_on_report'     => false,
     'fail_on_zero_files' => false,
 
